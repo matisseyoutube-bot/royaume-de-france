@@ -1,0 +1,219 @@
+{
+ "version": "1.6.0",
+ "minecraft": "1.21.1",
+ "neoforge": "21.1.268",
+ "serveurNom": "Royaume de France",
+ "serveurIp": "91.197.6.19:21304",
+ "nouveautes": "Sièges et engins de siège · Saisons Nord / Sud · Invasion anglaise au jour 20",
+ "mods": [
+  {
+   "file": "FarmersDelight-1.21.1-1.3.4.jar",
+   "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+   "sha1": "27675ddfcb8cc37e6ea1ab6c15051c7949d94657",
+   "size": 3160490
+  },
+  {
+   "file": "BrewinAndChewin-neoforge-4.5.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/hIu9KJTT/versions/MbcR48Ou/BrewinAndChewin-neoforge-4.5.0%2B1.21.1.jar",
+   "sha1": "bc86c776779b16dec386f4b667ff46d9e2ecb88d",
+   "size": 1575450
+  },
+  {
+   "file": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar",
+   "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
+   "size": 13944698
+  },
+  {
+   "file": "moonlight-1.21.1-3.9.2-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/GqMmkb57/moonlight-1.21.1-3.9.2-neoforge.jar",
+   "sha1": "b5d9f7f7ec820ba7757ff4982222a5805b8ae8ef",
+   "size": 2392620
+  },
+  {
+   "file": "epic-knights-1.21.1-neoforge-10.17.jar",
+   "url": "https://cdn.modrinth.com/data/L6jvzao4/versions/Pzhaw0LB/epic-knights-1.21.1-neoforge-10.17.jar",
+   "sha1": "10e69babca73fc56a6296ac08ba6b68b06997fd8",
+   "size": 2818926
+  },
+  {
+   "file": "cloth-config-15.0.140-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
+   "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+   "size": 1163890
+  },
+  {
+   "file": "architectury-13.0.12-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
+   "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
+   "size": 584731
+  },
+  {
+   "file": "bettercombat-neoforge-2.4.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/VhIOvcXP/bettercombat-neoforge-2.4.0%2B1.21.1.jar",
+   "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
+   "size": 1045389
+  },
+  {
+   "file": "player-animation-lib-forge-2.0.4+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
+   "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
+   "size": 203149
+  },
+  {
+   "file": "recruits-1.21.1-1.15.2.jar",
+   "url": "https://cdn.modrinth.com/data/WOg9lm4u/versions/IYZdzeH9/recruits-1.21.1-1.15.2.jar",
+   "sha1": "950b96c29619523c517133f01bc4a7347e9c050b",
+   "size": 2850634
+  },
+  {
+   "file": "lightmanscurrency-1.21-2.3.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/wvMc8AJt/versions/XMHRtEIk/lightmanscurrency-1.21-2.3.0.6.jar",
+   "sha1": "bb16d428902b6d83c5203e9cf50984ef4b9f769a",
+   "size": 8073221
+  },
+  {
+   "file": "waystones-neoforge-1.21.1-21.1.48.jar",
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/EpHwPiaA/waystones-neoforge-1.21.1-21.1.48.jar",
+   "sha1": "0ae4ae9ae6622e9dfca22cf611f995b0d5468919",
+   "size": 1254655
+  },
+  {
+   "file": "balm-neoforge-1.21.1-21.0.68.jar",
+   "url": "https://cdn.modrinth.com/data/MBAkmtvl/versions/b9HO7oBA/balm-neoforge-1.21.1-21.0.68.jar",
+   "sha1": "be8a1146d9d551edb115096c3045711360775fb0",
+   "size": 786009
+  },
+  {
+   "file": "open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+   "url": "https://cdn.modrinth.com/data/gF3BGWvG/versions/ZekDWLzZ/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
+   "sha1": "2173577940e069adf64fec02748a991a63bc0f98",
+   "size": 2051671
+  },
+  {
+   "file": "xaerominimap-neoforge-1.21.1-26.6.0.jar",
+   "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/irjR7dHk/xaerominimap-neoforge-1.21.1-26.6.0.jar",
+   "sha1": "551e8e2aa3498b506cc949a74606cdc0380e5e00",
+   "size": 2186351
+  },
+  {
+   "file": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+   "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/SnQ4SoDe/xaeroworldmap-neoforge-1.21.1-1.47.0.jar",
+   "sha1": "2936c9cb9dfbdab145fe6f1e8ae2c68915246a5f",
+   "size": 1427078
+  },
+  {
+   "file": "voicechat-neoforge-1.21.1-2.6.22.jar",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+   "sha1": "3b2001d8df61fe6dc03dcd5f5cd4a8f49821feb0",
+   "size": 4918442
+  },
+  {
+   "file": "jei-1.21.1-neoforge-19.76.1.484.jar",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar",
+   "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+   "size": 7104181
+  },
+  {
+   "file": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+   "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
+   "size": 347249
+  },
+  {
+   "file": "Jade-1.21.1-NeoForge-15.10.6.jar",
+   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+   "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
+   "size": 726853
+  },
+  {
+   "file": "appleskin-neoforge-mc1.21-3.0.9.jar",
+   "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
+   "sha1": "81cf0e668f991f83ac8820c386fbd6c9c3602246",
+   "size": 75804
+  },
+  {
+   "file": "corpse-neoforge-1.21.1-1.1.22.jar",
+   "url": "https://cdn.modrinth.com/data/WrpuIfhw/versions/SElnDbg1/corpse-neoforge-1.21.1-1.1.22.jar",
+   "sha1": "0d73e082e4d5c0f185aa8030bcefb68c259d1107",
+   "size": 256780
+  },
+  {
+   "file": "comforts-neoforge-9.0.5+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/3kpPjcTc/comforts-neoforge-9.0.5%2B1.21.1.jar",
+   "sha1": "21d6bee3821d62fe3356c51fb1d697871a3087ff",
+   "size": 422658
+  },
+  {
+   "file": "carryon-neoforge-1.21.1-2.2.6.13.jar",
+   "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar",
+   "sha1": "2ceb0d9284525b6cb2a214c88cf6511cab91f601",
+   "size": 361486
+  },
+  {
+   "file": "mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/jiXRXiSt/mcw-roofs-2.3.2-mc1.21.1neoforge.jar",
+   "sha1": "05806ff152fab56f7c1b4b215d772ea73611283d",
+   "size": 1784829
+  },
+  {
+   "file": "mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/dtWC90iB/versions/Z5V3Ps7S/mcw-furniture-3.4.1-mc1.21.1neoforge.jar",
+   "sha1": "3dccc819f14bcc60b3683edd82ca8c5e64964229",
+   "size": 2080436
+  },
+  {
+   "file": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar",
+   "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+   "size": 1292934
+  },
+  {
+   "file": "ferritecore-7.0.3-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/x7kQWVju/ferritecore-7.0.3-neoforge.jar",
+   "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+   "size": 121559
+  },
+  {
+   "file": "modernfix-neoforge-5.28.0+mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/bxqTIGhS/modernfix-neoforge-5.28.0%2Bmc1.21.1.jar",
+   "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+   "size": 643128
+  },
+  {
+   "file": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar",
+   "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
+   "size": 1524256
+  },
+  {
+   "file": "MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+   "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
+   "sha1": "6dae57f4f50f7808d2ed9a18f6cd1c0d4640c6bc",
+   "size": 73938
+  },
+  {
+   "file": "siege-machines-1.33.jar",
+   "url": "https://cdn.modrinth.com/data/ctnEXZ5V/versions/OVtxchAg/%5B1.21.1-neoforge%5D-Siege-Machines-1.33.jar",
+   "sha1": "86d95bdbe77ad43c97056d7f1a72c9d5d7ff82ad",
+   "size": 1864081
+  },
+  {
+   "file": "geckolib-neoforge-1.21.1-4.9.6.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
+   "sha1": "56a92ca535021e7ebcc55c51617500d708416ca0",
+   "size": 639024
+  },
+  {
+   "file": "royaume-1.6.0.jar",
+   "url": "https://raw.githubusercontent.com/matisseyoutube-bot/royaume-de-france/main/mods/royaume-1.6.0.jar",
+   "sha1": "763d264dc53842e381c392fce43467f92dfa1dd4",
+   "size": 182247
+  }
+ ],
+ "launcher": {
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/matisseyoutube-bot/royaume-de-france/main/launcher/RoyaumeDeFrance.exe",
+  "sha1": "8bf27e20d0302bf8fe9a4777efc1ae5b157b72d3"
+ }
+}
