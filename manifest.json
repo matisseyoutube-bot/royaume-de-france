@@ -1,10 +1,10 @@
 {
- "version": "1.6.0",
+ "version": "1.7.0",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "serveurNom": "Royaume de France",
  "serveurIp": "91.197.6.19:21304",
- "nouveautes": "Sièges et engins de siège · Saisons Nord / Sud · Invasion anglaise au jour 20",
+ "nouveautes": "Messager : un villageois recrute des soldats pour toi · Faune de France : ours, sangliers, cerfs, vautours… dans leurs vraies régions · Sièges, saisons et invasion anglaise",
  "mods": [
   {
    "file": "FarmersDelight-1.21.1-1.3.4.jar",
@@ -205,10 +205,16 @@
    "size": 639024
   },
   {
-   "file": "royaume-1.6.0.jar",
-   "url": "https://raw.githubusercontent.com/matisseyoutube-bot/royaume-de-france/main/mods/royaume-1.6.0.jar",
-   "sha1": "763d264dc53842e381c392fce43467f92dfa1dd4",
-   "size": 182247
+   "file": "naturalist-2.0.7-neoforge-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/9Yn8ig4c/naturalist-2.0.7-neoforge-1.21.1.jar",
+   "sha1": "a7f9f6d9991880c377d2248af5c1ea05a0aa1039",
+   "size": 11347884
+  },
+  {
+   "file": "royaume-1.7.0.jar",
+   "url": "https://raw.githubusercontent.com/matisseyoutube-bot/royaume-de-france/main/mods/royaume-1.7.0.jar",
+   "sha1": "4f452d5e2cc858c50d6017787203aafbc895ccfe",
+   "size": 200137
   }
  ],
  "launcher": {
