@@ -212,8 +212,8 @@
   }
  ],
  "launcher": {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "url": "https://raw.githubusercontent.com/matisseyoutube-bot/royaume-de-france/main/launcher/RoyaumeDeFrance.exe",
-  "sha1": "81156aac7a6e7ba9c5fcee6a5ef8cd537a5f4c14"
+  "sha1": "60346753cc0caac6c538a69c9fbba0d8087efac0"
  }
 }
