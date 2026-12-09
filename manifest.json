@@ -1,10 +1,10 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "minecraft": "1.21.1",
   "neoforge": "21.1.268",
   "serveurNom": "Royaume de France",
   "serveurIp": "91.197.6.19:21304",
-  "nouveautes": "Forge d'armes, butin des troupes et coffre à butin • Mercenaires étrangers et bâton de commandement • Métiers (mineur, bûcheron, forgeron) • Villageois maîtres • Pièces de cuivre chez les villageois • Vignobles et vergers par région • Abattage réaliste des arbres • Météo réaliste",
+  "nouveautes": "Renforts : 5 nouvelles recrues par village toutes les 20 min · 1 lingot de fer = 5 pièces de fer à l'établi · Abattage réaliste et animations de combat retirés · Forge d'armes, butin des troupes et coffre à butin · Métiers (mineur, bûcheron, forgeron) · Villageois maîtres · Pièces de cuivre chez les villageois · Vignobles et vergers par région",
   "mods": [
     {
       "file": "FarmersDelight-1.21.1-1.3.4.jar",
@@ -47,18 +47,6 @@
       "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/xGfBrBzj/architectury-13.0.12-neoforge.jar",
       "sha1": "646dace27624ac08ad8d229fe15f6601a8b7fbb2",
       "size": 584731
-    },
-    {
-      "file": "bettercombat-neoforge-2.4.0+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/5sy6g3kz/versions/VhIOvcXP/bettercombat-neoforge-2.4.0%2B1.21.1.jar",
-      "sha1": "bacbc8c86671663e9998b141c5732250c1f4d4fb",
-      "size": 1045389
-    },
-    {
-      "file": "player-animation-lib-forge-2.0.4+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/gedNE4y2/versions/HJZB6bmA/player-animation-lib-forge-2.0.4%2B1.21.1.jar",
-      "sha1": "05be8ddcc78532b9a5520c718edc6c971cd0057c",
-      "size": 203149
     },
     {
       "file": "recruits-1.21.1-1.15.2.jar",
@@ -211,12 +199,6 @@
       "size": 11347884
     },
     {
-      "file": "peterwolfs-realistic-tree-felling-neoforge-1.1.9+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/matisseyoutube-bot/royaume-de-france/main/mods/peterwolfs-realistic-tree-felling-neoforge-1.1.9%2B1.21.1.jar",
-      "sha1": "32df6edcd3d4c949f15eb25e8be54a696f1c748c",
-      "size": 786573
-    },
-    {
       "file": "letsdo-foundation-neoforge-1.1.0.jar",
       "url": "https://cdn.modrinth.com/data/fUmGbGfK/versions/eJNr3phb/letsdo-foundation-neoforge-1.1.0.jar",
       "sha1": "48ee531fe6830bfb715d3de3ae64686e570cf034",
@@ -241,10 +223,10 @@
       "size": 917024
     },
     {
-      "file": "royaume-1.8.0.jar",
-      "url": "https://raw.githubusercontent.com/matisseyoutube-bot/royaume-de-france/main/mods/royaume-1.8.0.jar",
-      "sha1": "2cea40d60b65e4a9e402c0a4bc97bff2b787ddfe",
-      "size": 383324
+      "file": "royaume-1.8.1.jar",
+      "url": "https://raw.githubusercontent.com/matisseyoutube-bot/royaume-de-france/main/mods/royaume-1.8.1.jar",
+      "sha1": "0558c2c94b99c111625adfa608a0b645d23d1e5e",
+      "size": 387863
     }
   ],
   "launcher": {
